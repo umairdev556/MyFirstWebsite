@@ -1,0 +1,130 @@
+﻿
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: midnightblue;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header, .hero, .project-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+header, .projects, .contact {
+    background: navy;
+    padding: 30px 8%;
+}
+
+.logo, footer h3 {
+    font-size: 28px;
+}
+
+span, nav a:hover, .project-card h3 {
+    color: deepskyblue;
+}
+
+nav a, .social-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.hero {
+    padding: 70px 8%;
+}
+
+.intro {
+    max-width: 550px;
+}
+
+    .intro h1 {
+        font-size: 45px;
+        margin: 15px 0;
+    }
+
+.description, .project-card p {
+    color: lightgray;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: deepskyblue;
+    color: navy;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.profile img {
+    width: 260px;
+    height: 330px;
+    object-fit: cover;
+    border: 4px solid deepskyblue;
+    border-radius: 15px;
+}
+
+.projects, .contact, footer {
+    text-align: center;
+}
+
+.project-container {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.project-card {
+    background: midnightblue;
+    padding: 25px;
+    width: 280px;
+    border: 1px solid deepskyblue;
+    border-radius: 12px;
+}
+
+footer {
+    padding: 30px;
+}
+
+    footer p {
+        margin: 15px;
+        color: lightgray;
+    }
+
+@media (max-width: 768px) {
+    header, .hero, .project-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+    .intro h1 {
+        font-size: 32px;
+    }
+
+    .profile img {
+        width: 220px;
+        height: 280px;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 400px;
+    }
+}
