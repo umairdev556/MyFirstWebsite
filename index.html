@@ -6,141 +6,277 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mahar Umair Malana | Computer Science Student</title>
+    <title>Mahar Umair Malana | Personal Portfolio</title>
 
-    <meta name="description" content="Explore the personal portfolio of Mahar Umair Malana, an undergraduate Computer Science student at Air University, Islamabad.">
+    <meta name="description" content="Official personal portfolio of Mahar Umair Malana, Computer Science student at Air University Islamabad.">
     <meta name="author" content="Mahar Umair Malana">
     <meta name="robots" content="index, follow">
 
     <link rel="canonical" href="https://umairdev556.github.io/MyFirstWebsite/">
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header class="site-header">
+    <!-- Navigation Controls -->
+    <input type="radio" name="page" id="tab-home" checked>
+    <input type="radio" name="page" id="tab-about">
+    <input type="radio" name="page" id="tab-education">
+    <input type="radio" name="page" id="tab-skills">
+    <input type="radio" name="page" id="tab-projects">
+    <input type="radio" name="page" id="tab-contact">
 
-        <a class="logo" href="#home">Umair<span>.</span></a>
+    <!-- Header -->
+    <header>
+
+        <div class="logo">Umair<span>.</span></div>
 
         <nav>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#hobbies">Hobbies</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <label for="tab-home">Home</label>
+            <label for="tab-about">About</label>
+            <label for="tab-education">Education</label>
+            <label for="tab-skills">Skills</label>
+            <label for="tab-projects">Projects</label>
+            <label for="tab-contact">Contact</label>
         </nav>
 
     </header>
 
     <main>
 
-        <section class="hero" id="home">
+        <!-- HOME PAGE -->
+        <section class="page home-page" id="home">
 
-            <div class="intro">
+            <div class="home-content">
 
-                <p class="eyebrow">WELCOME TO MY PERSONAL PORTFOLIO</p>
+                <p class="small-heading">WELCOME TO MY PORTFOLIO</p>
 
                 <h1>Hello, I'm <span>Mahar Umair Malana</span></h1>
 
-                <h2>Undergraduate Computer Science Student</h2>
+                <h2>Computer Science Student</h2>
 
-                <p class="description">
-                    I am an undergraduate student at Air University
-                    in Islamabad, where I study Computer Science.
-                    I am interested in programming, technology and
-                    web development. I enjoy learning new skills
-                    and building useful projects.
+                <p>
+                    I am an undergraduate student at Air University,
+                    Islamabad, pursuing Computer Science. I am
+                    passionate about programming, technology and
+                    web development.
                 </p>
 
-                <a href="#about" class="button">Learn More About Me</a>
+                <label for="tab-about" class="btn">
+                    More About Me
+                </label>
 
             </div>
 
-            <div class="profile">
+            <div class="profile-image">
 
                 <img
                     src="https://raw.githubusercontent.com/umairdev556/MyFirstWebsite/main/myphoto.jpg.webp.jpeg"
-                    alt="Profile photograph of Mahar Umair Malana">
+                    alt="Mahar Umair Malana">
 
             </div>
 
         </section>
 
-        <section class="section" id="about">
+        <!-- ABOUT PAGE -->
+        <section class="page" id="about">
 
-            <p class="eyebrow">GET TO KNOW ME</p>
+            <div class="section-heading">
+                <p class="small-heading">GET TO KNOW ME</p>
+                <h1>About Me</h1>
+                <p>My personal background and introduction</p>
+            </div>
 
-            <h2>About Me</h2>
+            <div class="content-box">
 
-            <div class="about-card">
+                <h2>Who Am I?</h2>
 
                 <p>
-                    My name is Mahar Umair Malana, and I come
-                    from Chak No. 7NP, Sadiqabad, Pakistan.
-                    I belong to a middle-class family and have
-                    always been interested in getting an education.
+                    My name is Mahar Umair Malana. I belong to
+                    Chak No. 7NP, Sadiqabad, Pakistan.
                 </p>
 
                 <p>
-                    My passion for learning brought me to Islamabad,
-                    where I am continuing my studies in Computer
-                    Science at Air University.
+                    I come from a middle-class family and have
+                    always been passionate about education.
+                    My interest in learning and achieving my
+                    academic goals brought me to Islamabad.
                 </p>
 
                 <p>
-                    I believe that education, consistency and hard
-                    work are important for personal growth. I am
-                    working to improve my programming skills and
-                    gain practical experience through projects.
+                    Currently, I am studying Computer Science
+                    at Air University, Islamabad. I want to
+                    improve my knowledge of technology and
+                    programming and develop useful projects.
+                </p>
+
+                <p>
+                    I believe that education, dedication and
+                    hard work are important for personal and
+                    professional growth.
                 </p>
 
             </div>
 
         </section>
 
-        <section class="section" id="education">
+        <!-- EDUCATION PAGE -->
+        <section class="page" id="education">
 
-            <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+            <div class="section-heading">
+                <p class="small-heading">MY ACADEMIC JOURNEY</p>
+                <h1>Education</h1>
+                <p>My educational background and achievements</p>
+            </div>
 
-            <h2>Education</h2>
+            <div class="education-container">
 
-            <div class="education-grid">
+                <div class="education-card">
 
-                <div class="info-card">
+                    <div class="number">01</div>
 
-                    <h3>Matriculation</h3>
+                    <h2>Matriculation</h2>
 
-                    <p class="place">Iqra Public School, Sadiqabad</p>
+                    <h3>Iqra Public School, Sadiqabad</h3>
 
                     <p>
-                        I achieved 1,149 marks out of 1,200.
+                        I completed my matriculation from
+                        Iqra Public School, Sadiqabad.
+                    </p>
+
+                    <div class="marks">
+                        1149 / 1200 Marks
+                    </div>
+
+                </div>
+
+                <div class="education-card">
+
+                    <div class="number">02</div>
+
+                    <h2>Intermediate</h2>
+
+                    <h3>Iqra Postgraduate College</h3>
+
+                    <p>
+                        I completed my intermediate education
+                        from Iqra Postgraduate College.
+                    </p>
+
+                    <div class="marks">
+                        1053 / 1200 Marks
+                    </div>
+
+                </div>
+
+                <div class="education-card">
+
+                    <div class="number">03</div>
+
+                    <h2>Undergraduate Studies</h2>
+
+                    <h3>Air University, Islamabad</h3>
+
+                    <p>
+                        I am currently pursuing my undergraduate
+                        studies in Computer Science at
+                        Air University, Islamabad.
+                    </p>
+
+                    <div class="marks">
+                        Currently Studying
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS PAGE -->
+        <section class="page" id="skills">
+
+            <div class="section-heading">
+                <p class="small-heading">MY TECHNICAL KNOWLEDGE</p>
+                <h1>My Skills</h1>
+                <p>Technologies I am learning and practising</p>
+            </div>
+
+            <div class="skills-container">
+
+                <div class="skill-card">
+                    <h2>HTML</h2>
+                    <p>Creating the structure of web pages.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h2>CSS</h2>
+                    <p>Designing and styling websites.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h2>C++</h2>
+                    <p>Learning programming fundamentals and problem solving.</p>
+                </div>
+
+                <div class="skill-card">
+                    <h2>JavaScript</h2>
+                    <p>Learning to make websites interactive.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS PAGE -->
+        <section class="page" id="projects">
+
+            <div class="section-heading">
+                <p class="small-heading">MY PRACTICAL WORK</p>
+                <h1>My Projects</h1>
+                <p>Some academic and personal projects</p>
+            </div>
+
+            <div class="projects-container">
+
+                <div class="project-card">
+
+                    <span>01</span>
+
+                    <h2>Personal Portfolio Website</h2>
+
+                    <p>
+                        A personal website developed using
+                        HTML and CSS to introduce myself
+                        and present my information.
                     </p>
 
                 </div>
 
-                <div class="info-card">
+                <div class="project-card">
 
-                    <h3>Intermediate</h3>
+                    <span>02</span>
 
-                    <p class="place">Iqra Postgraduate College</p>
+                    <h2>Student Management System</h2>
 
                     <p>
-                        I achieved 1,053 marks out of 1,200.
+                        A C++ academic project designed to
+                        manage student information and
+                        academic records.
                     </p>
 
                 </div>
 
-                <div class="info-card">
+                <div class="project-card">
 
-                    <h3>Undergraduate Studies</h3>
+                    <span>03</span>
 
-                    <p class="place">Air University, Islamabad</p>
+                    <h2>Car Showroom Management</h2>
 
                     <p>
-                        I am currently pursuing an undergraduate
-                        degree in Computer Science.
+                        A C++ project designed to manage
+                        car inventory, customers, billing
+                        and sales records.
                     </p>
 
                 </div>
@@ -149,126 +285,36 @@
 
         </section>
 
-        <section class="section" id="skills">
+        <!-- CONTACT PAGE -->
+        <section class="page" id="contact">
 
-            <p class="eyebrow">WHAT I AM LEARNING</p>
-
-            <h2>My Skills</h2>
-
-            <p class="section-intro">
-                I am developing my technical skills through
-                coursework and regular practice.
-            </p>
-
-            <div class="skill-list">
-
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>C++</span>
-                <span>JavaScript</span>
-
+            <div class="section-heading">
+                <p class="small-heading">LET'S CONNECT</p>
+                <h1>Contact Me</h1>
+                <p>Feel free to connect with me</p>
             </div>
 
-        </section>
+            <div class="contact-box">
 
-        <section class="section" id="hobbies">
+                <h2>Get In Touch</h2>
 
-            <p class="eyebrow">OUTSIDE MY STUDIES</p>
+                <p>
+                    If you are interested in technology,
+                    programming or my projects, you can
+                    contact me through email.
+                </p>
 
-            <h2>Hobbies & Interests</h2>
+                <div class="contact-detail">
 
-            <div class="hobby-grid">
+                    <strong>Email Address</strong>
 
-                <div class="info-card">
-
-                    <h3>Cricket</h3>
-
-                    <p>
-                        I enjoy playing cricket in my free time.
-                    </p>
-
-                </div>
-
-                <div class="info-card">
-
-                    <h3>Volleyball</h3>
-
-                    <p>
-                        I also enjoy playing volleyball and
-                        participating in team activities.
-                    </p>
+                    <a href="mailto:maharumair2106@gmail.com">
+                        maharumair2106@gmail.com
+                    </a>
 
                 </div>
 
             </div>
-
-        </section>
-
-        <section class="section" id="projects">
-
-            <p class="eyebrow">MY PRACTICAL WORK</p>
-
-            <h2>My Projects</h2>
-
-            <div class="project-grid">
-
-                <div class="info-card">
-
-                    <h3>Personal Portfolio Website</h3>
-
-                    <p>
-                        A personal website built using HTML and CSS
-                        to introduce myself and share my work.
-                    </p>
-
-                </div>
-
-                <div class="info-card">
-
-                    <h3>Student Management System</h3>
-
-                    <p>
-                        A C++ academic project designed to manage
-                        student information and academic records.
-                    </p>
-
-                </div>
-
-                <div class="info-card">
-
-                    <h3>Car Showroom Management</h3>
-
-                    <p>
-                        A C++ project for managing car inventory,
-                        customers, billing and sales records.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <section class="section contact-section" id="contact">
-
-            <p class="eyebrow">LET'S CONNECT</p>
-
-            <h2>Contact Me</h2>
-
-            <p>
-                If you would like to connect with me about
-                learning, technology or my projects, feel
-                free to send me an email.
-            </p>
-
-            <a class="button"
-               href="mailto:maharumair2106@gmail.com">
-                Contact Me
-            </a>
-
-            <p class="email">
-                Email: maharumair2106@gmail.com
-            </p>
 
         </section>
 
@@ -276,9 +322,7 @@
 
     <footer>
 
-        <a class="logo footer-logo" href="#home">
-            Umair<span>.</span>
-        </a>
+        <h2>Umair<span>.</span></h2>
 
         <p>Computer Science Student | Air University, Islamabad</p>
 
